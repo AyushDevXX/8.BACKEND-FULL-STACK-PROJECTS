@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Ayush's Portfolio</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <img src="./assets/ham_burger.png" alt="Menu" style="filter: brightness(0) invert(1); width: 30px;">
+            </div>
+            <div class="right">
+                <ul class="nav-links">
+                    <li><a href="#first-section">Home</a></li>
+                    <li><a href="#first-section">About</a></li>
+                    <li><a href="#second-section">Services</a></li>
+                    <li><a href="#second-section">Projects</a></li>
+                    <li><a href="#footer-container">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection" id="first-section">
+            <div class="leftSection">
+                <div class="text-box">
+                    <span>Hello my name is </span><span class="purple">Ayush</span>
+                    <div id="unique"><span>And I am a</span> <span>Passionate</span></div>
+                    <span id="element"></span>
+                    <div class="buttons">
+                        <button class="btn resume-btn">Download resume</button>
+                        <button class="btn"><a href="https://github.com/ayush907">Github</a></button>
+                        <button class="btn"><a href="https://www.linkedin.com/in/ayush907">Linkedin</a></button>
+                    </div>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="./assets/port_bg.png" alt="" style="filter: brightness(1.5);">
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="secondSection" id="second-section">
+            <p class="text-grey">What I have done so far</p>
+            <h1>My Skills</h1>
+
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="./assets/react.svg" alt="" style="filter: brightness(2);">
+                    <div class="vertical-title">
+                        React.js (Frontend Development)
+                    </div>
+                    <div class="vertical-desc">
+                        Built multiple interactive UI components, managed state using Redux, and optimized performance
+                        with React.memo & lazy loading.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/node.svg" alt="" style="filter: brightness(2.5);">
+                    <div class="vertical-title">
+                        Node.js & Express.js (Backend Development)
+                    </div>
+                    <div class="vertical-desc">
+                        Developed RESTful APIs, implemented authentication with JWT, and handled database operations
+                        using MongoDB & Mongoose.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/Flask.png" alt="" style="filter: brightness(2) invert(1);">
+                    <div class="vertical-title">
+                        Flask (Python Backend)
+                    </div>
+                    <div class="vertical-desc">
+                        Created lightweight web applications, implemented API endpoints, and deployed models using Flask
+                        for AI-driven projects.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/machine.png" alt="" style="filter: brightness(2.5);">
+                    <div class="vertical-title">
+                        Machine Learning (Model Building & Optimization)
+                    </div>
+                    <div class="vertical-desc">
+                        Worked with supervised & unsupervised learning, data preprocessing using Pandas & NumPy, and
+                        built models with Scikit-learn.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="./assets/neural.png" alt="" style="filter: brightness(2);">
+                    <div class="vertical-title">
+                        Neural Networks & Deep Learning
+                    </div>
+                    <div class="vertical-desc">
+                        Trained neural networks using TensorFlow, fine-tuned pre-trained models, and worked on NLP &
+                        computer vision projects.
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container" id="footer-container">
+            <div class="footer-logo">
+                <h2>Ayush's Portfolio</h2>
+                <p>Building the future, one line of code at a time.</p>
+            </div>
+
+            <div class="footer-links"">   
+                <h2>Follow Me</h2>
+                <ul>
+                    <li><a href=" https://www.instagram.com/ayush_dhek7?igsh=NGN5Z3AxM3hqZmgw "><img src="
+                ./assets/Instagram-Logo.wine.svg" alt="" style="width: 6rem; height: auto;"></a></li>
+                <li><a href="https://www.linkedin.com/in/ayush907"><img src="./assets/LinkedIn-Logo.wine.svg" alt=""
+                            style="width: 6rem; height: auto;"></a></li>
+                <li><a href="https://github.com/ayush907"><img src="./assets/GitHub-Wordmark-White-Logo.wine.svg" alt=""
+                            style="width: 6rem; height: auto;"></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>Email: dhekayush@gmail.com</p>
+                <p>Phone: +91 8979611083</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Ayush's Portfolio. All rights reserved. No part of this site may be reproduced without permission.
+            </p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['web developer', "ML Enthusiast"],
+            typeSpeed: 50,
+        });
+    </script>
+
+    <script>
+        function toggleMenu() {
+            let navLinks = document.querySelector(".nav-links");
+            let isActive = navLinks.classList.toggle("active");
+
+            let hamburger = document.querySelector(".hamburger img"); // Directly selecting the <img> inside .hamburger
+
+            if (isActive) {
+                hamburger.src = "./assets/cross.svg"; // Replace with the new icon when menu is open
+            } else {
+                hamburger.src = "./assets/ham_burger.png"; // Restore the old icon when menu is closed
+            }
+        }
+
+
+        document.addEventListener("click", function (event) {
+            let menu = document.querySelector(".nav-links");
+            let hamburger = document.querySelector(".hamburger");
+
+            // Agar user kisi bhi jagah click kare lekin hamburger aur sidebar ke andar nahi kare
+            if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+                menu.classList.remove("active");
+
+                let ham_img = document.querySelector(".hamburger img")
+                ham_img.src = "./assets/ham_burger.png";
+            }
+        });
+    </script>
+
+    <!-- script for downloading the resume -->
+    <script>
+        document.querySelector(".resume-btn").addEventListener("click", () => {
+            const resumePath = "resume/Ayush_final_resume.pdf"; // Adjust the path based on your folder structure
+            const link = document.createElement("a");
+            link.href = resumePath;
+            link.download = "Ayush_Resume.pdf"; // Name of the downloaded file
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,213 @@
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+}
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        padding: 0 24px;
+    }
+
+    .hamburger {
+        position: relative;
+        left: 71px;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 79px;
+        right: -160%;
+        /* Initially hidden */
+        width:20%;
+        /* Takes 60% of the screen */
+        height: 27vh;
+        background: linear-gradient(to right, #1f0a3c, #240E5B, #3f0fa7, #1f64c5);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 40px;
+        z-index: 1000;
+        transition: right 0.5s cubic-bezier(0.17, 0.63, 0.35, 1.04);
+        box-shadow: -2px 0px 10px rgba(0, 0, 0, 0.5);
+        border-radius: 15px;
+    }
+    
+
+    /* Show Sidebar */
+    .nav-links.active {
+        right: 0;
+    }
+
+    /* Sidebar Links */
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        padding: 10px;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s ease-in-out;
+    }
+
+    /* Hover Effect */
+    .nav-links a:hover {
+        background: rgba(255, 255, 255, 0.2);
+        color: rgb(240, 8, 240);
+        border-radius: 8px;
+    }
+
+    .hamburger {
+        display: block;
+        /* Show hamburger icon */
+    }
+
+    body {
+        background-color: black;
+    }
+
+    main hr {
+        margin: 51px 25px;
+    }
+
+    .firstSection {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+        gap: 3rem;
+        margin: 0px 0;
+    }
+
+    .rightSection img {
+        width: 200%;
+        position: relative;
+        left: -74px;
+        top: 13px;
+    }
+
+    .leftSection {
+        height: 530px;
+        width: 100%;
+        background-color: rgb(13, 13, 79);
+        display: flex;
+        align-items: last baseline;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+    }
+
+
+    .secondSection {
+        max-width: 80vw;
+        margin: 50px auto;
+        height: 1000px;
+    }
+
+    .secondSection .box {
+        width: 80vw;
+        background: white;
+        height: 2px;
+        margin: 45px auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .secondSection .vertical {
+        height: 94px;
+        width: 1px;
+        background-color: white;
+        margin: 46px 17px;
+    }
+
+    .vertical-title {
+        position: relative;
+        top: -59px;
+        left: 32px;
+        width: 217px;
+        font-size: 15px;
+    }
+
+    .vertical-desc {
+        position: relative;
+        top: -51px;
+        left: 33px;
+        color: grey;
+        width: 150px;
+        font-size: 9.5px;
+    }
+
+    .left {
+        font-size: 19px;
+        font-weight: bold;
+    }
+
+    footer {
+        background: linear-gradient(to right, #1c1c1c, #333333);
+        color: #fff;
+        font-family: Arial, sans-serif;
+    }
+
+    footer {
+        padding: 22px 0;
+        border-top: 2px solid grey;
+    }
+
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-links ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    .footer-contact{
+        font-family: "Patrick Hand";
+    }
+
+    .footer-logo{
+        font-family: "Patrick Hand";
+    }
+
+    .footer-bottom{
+        font-family: "Patrick Hand"
+    }
+
+
+    .nav-links li {
+        border-bottom: 2px solid white;
+        border-radius: 17px;
+        font-family: "Patrick Hand";
+        font-weight: bold;
+    }
+
+    .text-box{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .text-box span{
+        opacity: 1;
+        text-shadow: 3px -3px rgb(13, 13, 79);
+        font-family: "Patrick Hand";
+        font-weight: bold;
+    }
+
+    .text-box #unique{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
